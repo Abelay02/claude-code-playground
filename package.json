@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-playground",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A playground repository for exploring Claude Code on mobile/web",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^9.17.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
